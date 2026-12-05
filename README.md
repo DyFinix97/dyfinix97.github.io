@@ -22,20 +22,20 @@ https://dl.google.com/android/repository/platform-tools-latest-windows.zip
 
 Open the ZIP (WinRAR here) and click **Extract To**.
 
-![Extract To](images/01-extract-to.png)
+![Extract To](01-extract-to.png)
 
 Set the destination to `C:\Users\<YourName>\Downloads`, then click **OK**. (The screenshot shows the default path before changing it.)
 
-![Extraction path](images/02-extract-path.png)
+![Extraction path](02-extract-path.png)
 
 You should now have a `platform-tools` folder.
 
-![Folder](images/03-folder.png)
-![Path](images/04-path.png)
+![Folder](03-folder.png)
+![Path](04-path.png)
 
 Open the folder (you will see `adb`). Press **Ctrl+L**, type `cmd`, press **Enter**.
 
-![Open CMD](images/05-open-cmd.png)
+![Open CMD](05-open-cmd.png)
 
 *No more pictures for the setup steps (the author got lazy).*
 
@@ -44,7 +44,7 @@ In RuStudio, tap **MCP** in the top bar.
 - The status line shows the address, for example `Listening on 127.0.0.1:44755`. The number after `:` is your **PORT**.
 - Get your **token** from the same MCP panel.
 
-![MCP panel](images/06-mcp-panel.jpg)
+![MCP panel](06-mcp-panel.jpg)
 
 ## 3. Connect the phone (choose A or B)
 
